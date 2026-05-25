@@ -1,0 +1,15 @@
+{
+    "name": "tasktracker.pranay",
+    "description": "A simple Ubuntu Touch app to manage daily tasks with priorities and due dates.",
+    "architecture": "$ENV{ARCH}",
+    "title": "Task Tracker",
+    "hooks": {
+        "tasktracker": {
+            "apparmor": "tasktracker.apparmor",
+            "desktop":  "tasktracker.desktop"
+        }
+    },
+    "version": "1.0.0",
+    "maintainer": "Pranay patel <pranaypatel176@gmail.com>",
+    "framework" : "$ENV{CLICK_FRAMEWORK}"
+}
